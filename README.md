@@ -51,8 +51,8 @@ Le site est buildé dans le dépôt `ganassi_generator` (corpus local non publi�
 
 ```bash
 # dans ganassi_generator
-python3 pwa/build_dataset.py            # dataset + notations + MIDI + icônes
-rsync -a --delete pwa/app/ ~/Documents/PERSO/ganassi_app/app/
+python3 ganassi_pwa/build_dataset.py (dépôt ganassi_generator)            # dataset + notations + MIDI + icônes
+rsync -a --delete ganassi_pwa/app/ ~/Documents/PERSO/ganassi_app/app/
 # dans ganassi_app
 git add -A && git commit -m "feat: ..." && git tag v1.x.y && git push && git push --tags
 ```
