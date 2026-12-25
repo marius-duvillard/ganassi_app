@@ -1,0 +1,47 @@
+name: GitHub Pages & Release
+
+# Déploiement sur GitHub Pages + création d'une release GitHub, déclenchés
+# par un tag v* (ex. v1.0.0) ou manuellement (bouton Actions).
+#
+# Particularité vs galoubet_app : aucun build npm ici — le site est pré-buildé
+# et commité dans app/ (les artefacts de build — dataset, notations Verovio,
+# MIDI — sont produits dans le dépôt ganassi_generator via pwa/build_dataset.py,
+# à partir du corpus local non publié). Voir README.md, section « Mise à jour ».
+
+permissions:
+  contents: write # création de la release
+  pages: write # déploiement Pages
+  id-token: write # exigé par actions/deploy-pages
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Upload artifact Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+
+      - name: Déploiement GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Compression app.zip
+        run: cd app && zip -qr ../app.zip .
+
+      - name: Release GitHub
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "Ganassi Fontegara ${{ github.ref_name }}"
+          files: app.zip
+          generate_release_notes: true

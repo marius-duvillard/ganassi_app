@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ganassi — Fontegara 1535</title>
+  <meta name="description" content="Explorer les diminutions de la Fontegara de Silvestro Ganassi : 2825 exemples, notation, écoute.">
+  <meta name="theme-color" content="#2a2118">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Ganassi <span class="sub">Fontegara · Venise 1535</span></h1>
+    <div class="topbar-actions">
+      <span id="offline-badge" class="badge-offline" hidden>hors ligne</span>
+      <button id="btn-install" class="btn btn-gold" hidden>Installer</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Vue recherche ===== -->
+    <section id="view-search">
+      <form id="filters" autocomplete="off">
+        <div class="filters-head">
+          <h2>Recherche par critères</h2>
+          <button type="button" id="btn-reset" class="btn btn-ghost">Réinitialiser</button>
+        </div>
+        <div id="filter-groups"><!-- généré par app.js --></div>
+        <div class="filters-refine">
+          <h3>Raffinements</h3>
+          <div class="refine-grid">
+            <label>Ambitus min <input type="number" id="f-amb-min" min="1" value="1"></label>
+            <label>Ambitus max <input type="number" id="f-amb-max" min="1" value="15"></label>
+            <label>Notes min <input type="number" id="f-nb-min" min="1" value="1"></label>
+            <label>Notes max <input type="number" id="f-nb-max" min="1" value="93"></label>
+            <label>Note de départ
+              <select id="f-depart"><option value="">toutes</option></select>
+            </label>
+            <label>GFN <input type="number" id="f-gfn" min="1" placeholder="ex. 131"></label>
+          </div>
+        </div>
+      </form>
+
+      <div class="results-head">
+        <span id="result-count">…</span>
+        <label class="sort-label">Tri
+          <select id="sort">
+            <option value="id-asc">id ↑</option>
+            <option value="id-desc">id ↓</option>
+            <option value="nb-asc">notes ↑</option>
+            <option value="nb-desc">notes ↓</option>
+            <option value="gfn-asc">GFN ↑</option>
+          </select>
+        </label>
+      </div>
+      <ul id="results" class="results"></ul>
+      <p id="results-empty" class="empty" hidden>Aucun exemple ne correspond à ces critères.</p>
+      <div class="more-wrap"><button id="btn-more" class="btn" hidden>Charger plus</button></div>
+    </section>
+
+    <!-- ===== Vue détail ===== -->
+    <section id="view-detail" hidden><!-- généré par app.js --></section>
+  </main>
+
+  <footer class="credits">
+    <p>Projet original : William Dongois (HES-SO / HEM Genève) — <a href="https://ganassi.net" rel="noopener">ganassi.net</a>.
+       Corpus : alignement MusicXML Parrilla (<i>Fontegara</i>, 1535). Rendu de notation : Verovio.
+       Application autonome (PWA) du dépôt <i>ganassi_generator</i> — fonctionne hors ligne.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

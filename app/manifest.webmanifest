@@ -1,0 +1,19 @@
+{
+  "name": "Ganassi — Fontegara",
+  "short_name": "Ganassi",
+  "description": "Explorer les diminutions de la Fontegara de Silvestro Ganassi (Venise, 1535) : 2825 exemples indexés, notation, écoute.",
+  "id": "ganassi-fontegara",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf6ec",
+  "theme_color": "#2a2118",
+  "categories": ["education", "music"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
