@@ -1,225 +1,257 @@
-<svg width="476px" height="112px" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="q1py60h7">
+<svg width="484px" height="112px" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="z1k9li4a">
    <desc>Engraved by Verovio 6.5.0-7b6b58d</desc>
    <defs>
-      <path id="E050-q1py60h7" transform="scale(1,-1)" d="M 441 -245 Q 407 -251 365 -251 Q 278 -251 235 -231 Q 103 -168 48 -77 Q 7 -8 0 99 Q 0 102 -0.5 108.5 Q -1 115 -1 118 Q -1 200 44 288 Q 88 374 154 436 Q 227 504 307 563 Q 300 601 294 655 Q 289 709 289 744 Q 289 831 303.5 884 Q 318 937 358 1001 Q 410 1083 447 1083 Q 477 1083 516 991 Q 554 901 557 832 L 557 817 Q 557 740 542 690 Q 527 640 490 576 Q 436 493 392 458 Q 379 449 355 429 L 386 248 Q 402 250 414 250 Q 500 250 547 215 Q 636 150 645 31 Q 646 24 646 9 Q 646 -78 594 -142.5 Q 542 -207 465 -239 Q 469 -264 473 -292 Q 477 -320 482 -351.5 Q 487 -383 490 -401 Q 496 -438 496 -481 Q 496 -525 482 -551 Q 429 -648 324 -654 Q 322 -654 316 -654.5 Q 310 -655 308 -655 Q 257 -655 200 -628 Q 124 -592 120 -523 L 120 -512 Q 120 -468 140 -436 Q 166 -395 219 -392 L 225 -392 Q 261 -392 290 -418.5 Q 319 -445 322 -479 L 322 -488 Q 322 -564 217 -594 Q 242 -630 319 -630 Q 363 -630 401 -604.5 Q 439 -579 459 -545 Q 472 -522 472 -471 Q 472 -435 467 -404 Q 463 -378 454 -325 Q 445 -272 441 -245 Z M 461 939 Q 427 939 400 910.5 Q 373 882 357.5 837.5 Q 342 793 334 745 Q 326 697 326 653 Q 326 620 331 582 Q 404 639 458 710 Q 518 790 518 850 L 518 858 Q 512 939 463 939 L 461 939 Z M 406 119 L 460 -207 Q 570 -169 570 -46 Q 570 -31 569 -23 Q 559 119 418 119 L 406 119 Z M 382 117 Q 326 115 290 82.5 Q 254 50 254 -3 L 254 -10 Q 255 -43 279 -77.5 Q 303 -112 329 -125 Q 322 -129 319 -135 Q 206 -82 196 37 L 196 48 Q 196 95 221.5 137 Q 247 179 284 207 Q 318 232 362 243 L 333 413 Q 298 391 241 340 Q 168 276 132 221 Q 65 118 65 39 L 65 26 Q 73 -78 158 -150 Q 244 -223 361 -223 Q 398 -223 436 -214 Q 425 -148 404.5 -23 Q 384 102 382 117 Z" />
-      <path id="E084-q1py60h7" transform="scale(1,-1)" d="M 20 -78 Q 82 -7 110.5 64.5 Q 139 136 154 251 L 324 251 Q 315 229 277.5 173 Q 240 117 225 100 L 141 3 Q 88 -55 61 -78 L 223 -78 L 223 24 L 350 147 L 350 -78 L 407 -78 L 407 -117 L 350 -117 L 350 -151 Q 350 -216 407 -216 L 407 -250 L 163 -250 L 163 -214 Q 197 -214 210 -197 Q 223 -180 223 -144 L 223 -117 L 20 -117 L 20 -78 Z" />
-      <path id="E0A4-q1py60h7" transform="scale(1,-1)" d="M 0 -39 Q 0 20 56 76.5 Q 112 133 200 133 Q 250 133 282 107 Q 314 81 314 38 Q 314 -26 246.5 -79.5 Q 179 -133 96 -133 Q 0 -133 0 -39 Z" />
-      <path id="E243-q1py60h7" transform="scale(1,-1)" d="M 216 730 Q 214 733 211.5 736.5 Q 209 740 207 742.5 Q 205 745 205 746 L 201 756 Q 201 761 206 761 Q 211 761 219 754 Q 276 686 276 582 Q 276 533 259 488 Q 276 435 276 392 Q 276 265 154 151 Q 99 100 93 95 Q 77 80 60.5 56 Q 44 32 34.5 16 Q 25 0 22 0 L 0 0 L 0 190 L 0 380 Q 79 394 87 396 Q 172 422 217 474.5 Q 262 527 262 593 Q 262 662 216 730 Z M 248 463 Q 217 399 154 341 Q 99 290 93 285 Q 80 273 69.5 256.5 Q 59 240 50 219 Q 41 198 40 197 Q 71 202 87 206 Q 159 228 207 280 Q 255 332 255 406 Q 255 432 248 463 Z" />
-      <path id="E244-q1py60h7" transform="scale(1,-1)" d="M 248 -463 Q 255 -432 255 -406 Q 255 -332 207 -280 Q 159 -228 87 -206 Q 71 -202 40 -197 Q 41 -198 50 -219 Q 59 -240 69.5 -256.5 Q 80 -273 93 -285 Q 99 -290 154 -341 Q 217 -399 248 -463 Z M 206 -748 Q 255 -674 255 -599 Q 255 -530 212 -475.5 Q 169 -421 87 -396 Q 79 -394 0 -380 L 0 -190 L 0 0 L 0 190 L 22 190 Q 25 190 34.5 174 Q 44 158 60.5 134 Q 77 110 93 95 Q 99 90 154 39 Q 276 -75 276 -196 L 276 -202 Q 275 -271 257 -293 Q 276 -340 276 -392 Q 276 -435 259 -488 Q 276 -533 276 -582 Q 276 -633 256.5 -686 Q 237 -739 209 -772 Q 201 -779 196 -779 Q 191 -779 191 -774 L 195 -764 Q 195 -763 197 -760.5 Q 199 -758 201.5 -754.5 Q 204 -751 206 -748 Z M 247 -270 Q 255 -248 255 -216 Q 255 -142 207 -90 Q 159 -38 87 -16 Q 71 -12 40 -7 Q 41 -8 50 -29 Q 59 -50 69.5 -66.5 Q 80 -83 93 -95 Q 99 -100 154 -151 Q 219 -212 247 -270 Z" />
-      <path id="E241-q1py60h7" transform="scale(1,-1)" d="M 179 646 Q 177 649 173 657 Q 169 665 165 671.5 Q 161 678 161 679 L 157 689 Q 157 694 162 694 Q 167 694 175 687 Q 208 640 241 555 Q 276 464 276 392 Q 276 265 154 151 Q 99 100 93 95 Q 77 80 60.5 56 Q 44 32 34.5 16 Q 25 0 22 0 L 0 0 L 0 190 Q 79 204 87 206 Q 159 228 207 280 Q 255 332 255 406 Q 255 462 225 544 Q 209 587 179 646 Z" />
-      <path id="E240-q1py60h7" transform="scale(1,-1)" d="M 179 -646 Q 209 -587 225 -544 Q 255 -462 255 -406 Q 255 -332 207 -280 Q 159 -228 87 -206 Q 79 -204 0 -190 L 0 0 L 22 0 Q 25 0 34.5 -16 Q 44 -32 60.5 -56 Q 77 -80 93 -95 Q 99 -100 154 -151 Q 276 -265 276 -392 Q 276 -464 241 -555 Q 208 -640 175 -687 Q 167 -694 162 -694 Q 157 -694 157 -689 L 161 -679 Q 161 -678 165 -671.5 Q 169 -665 173 -657 Q 177 -649 179 -646 Z" />
-      <path id="E242-q1py60h7" transform="scale(1,-1)" d="M 206 -748 Q 255 -674 255 -599 Q 255 -530 212 -475.5 Q 169 -421 87 -396 Q 79 -394 0 -380 L 0 -190 L 0 0 L 22 0 Q 25 0 34.5 -16 Q 44 -32 60.5 -56 Q 77 -80 93 -95 Q 99 -100 154 -151 Q 276 -265 276 -392 Q 276 -435 259 -488 Q 276 -533 276 -582 Q 276 -633 256.5 -686 Q 237 -739 209 -772 Q 201 -779 196 -779 Q 191 -779 191 -774 L 195 -764 Q 195 -763 197 -760.5 Q 199 -758 201.5 -754.5 Q 204 -751 206 -748 Z M 248 -463 Q 255 -432 255 -406 Q 255 -332 207 -280 Q 159 -228 87 -206 Q 71 -202 40 -197 Q 41 -198 50 -219 Q 59 -240 69.5 -256.5 Q 80 -273 93 -285 Q 99 -290 154 -341 Q 217 -399 248 -463 Z" />
-      <path id="E0A2-q1py60h7" transform="scale(1,-1)" d="M 198 133 Q 281 133 343 97.5 Q 405 62 405 0 Q 405 -64 337 -98.5 Q 269 -133 178 -133 Q 99 -133 49.5 -98 Q 0 -63 0 0 Q 0 63 57 98 Q 114 133 198 133 Z M 293 -21 Q 293 -1 285 23 Q 274 53 252 77 Q 222 108 184 108 L 164 106 Q 141 98 128 78 Q 125 71 120 54 Q 117 44 117 27 Q 117 4 126 -30 Q 135 -63 160 -85 Q 183 -108 222 -108 Q 224 -108 240 -106 Q 268 -99 280 -76 Q 293 -52 293 -21 Z" />
+      <path id="E050-z1k9li4a" transform="scale(1,-1)" d="M 441 -245 Q 407 -251 365 -251 Q 278 -251 235 -231 Q 103 -168 48 -77 Q 7 -8 0 99 Q 0 102 -0.5 108.5 Q -1 115 -1 118 Q -1 200 44 288 Q 88 374 154 436 Q 227 504 307 563 Q 300 601 294 655 Q 289 709 289 744 Q 289 831 303.5 884 Q 318 937 358 1001 Q 410 1083 447 1083 Q 477 1083 516 991 Q 554 901 557 832 L 557 817 Q 557 740 542 690 Q 527 640 490 576 Q 436 493 392 458 Q 379 449 355 429 L 386 248 Q 402 250 414 250 Q 500 250 547 215 Q 636 150 645 31 Q 646 24 646 9 Q 646 -78 594 -142.5 Q 542 -207 465 -239 Q 469 -264 473 -292 Q 477 -320 482 -351.5 Q 487 -383 490 -401 Q 496 -438 496 -481 Q 496 -525 482 -551 Q 429 -648 324 -654 Q 322 -654 316 -654.5 Q 310 -655 308 -655 Q 257 -655 200 -628 Q 124 -592 120 -523 L 120 -512 Q 120 -468 140 -436 Q 166 -395 219 -392 L 225 -392 Q 261 -392 290 -418.5 Q 319 -445 322 -479 L 322 -488 Q 322 -564 217 -594 Q 242 -630 319 -630 Q 363 -630 401 -604.5 Q 439 -579 459 -545 Q 472 -522 472 -471 Q 472 -435 467 -404 Q 463 -378 454 -325 Q 445 -272 441 -245 Z M 461 939 Q 427 939 400 910.5 Q 373 882 357.5 837.5 Q 342 793 334 745 Q 326 697 326 653 Q 326 620 331 582 Q 404 639 458 710 Q 518 790 518 850 L 518 858 Q 512 939 463 939 L 461 939 Z M 406 119 L 460 -207 Q 570 -169 570 -46 Q 570 -31 569 -23 Q 559 119 418 119 L 406 119 Z M 382 117 Q 326 115 290 82.5 Q 254 50 254 -3 L 254 -10 Q 255 -43 279 -77.5 Q 303 -112 329 -125 Q 322 -129 319 -135 Q 206 -82 196 37 L 196 48 Q 196 95 221.5 137 Q 247 179 284 207 Q 318 232 362 243 L 333 413 Q 298 391 241 340 Q 168 276 132 221 Q 65 118 65 39 L 65 26 Q 73 -78 158 -150 Q 244 -223 361 -223 Q 398 -223 436 -214 Q 425 -148 404.5 -23 Q 384 102 382 117 Z" />
+      <path id="E084-z1k9li4a" transform="scale(1,-1)" d="M 20 -78 Q 82 -7 110.5 64.5 Q 139 136 154 251 L 324 251 Q 315 229 277.5 173 Q 240 117 225 100 L 141 3 Q 88 -55 61 -78 L 223 -78 L 223 24 L 350 147 L 350 -78 L 407 -78 L 407 -117 L 350 -117 L 350 -151 Q 350 -216 407 -216 L 407 -250 L 163 -250 L 163 -214 Q 197 -214 210 -197 Q 223 -180 223 -144 L 223 -117 L 20 -117 L 20 -78 Z" />
+      <path id="E0A4-z1k9li4a" transform="scale(1,-1)" d="M 0 -39 Q 0 20 56 76.5 Q 112 133 200 133 Q 250 133 282 107 Q 314 81 314 38 Q 314 -26 246.5 -79.5 Q 179 -133 96 -133 Q 0 -133 0 -39 Z" />
+      <path id="E241-z1k9li4a" transform="scale(1,-1)" d="M 179 646 Q 177 649 173 657 Q 169 665 165 671.5 Q 161 678 161 679 L 157 689 Q 157 694 162 694 Q 167 694 175 687 Q 208 640 241 555 Q 276 464 276 392 Q 276 265 154 151 Q 99 100 93 95 Q 77 80 60.5 56 Q 44 32 34.5 16 Q 25 0 22 0 L 0 0 L 0 190 Q 79 204 87 206 Q 159 228 207 280 Q 255 332 255 406 Q 255 462 225 544 Q 209 587 179 646 Z" />
+      <path id="E242-z1k9li4a" transform="scale(1,-1)" d="M 206 -748 Q 255 -674 255 -599 Q 255 -530 212 -475.5 Q 169 -421 87 -396 Q 79 -394 0 -380 L 0 -190 L 0 0 L 22 0 Q 25 0 34.5 -16 Q 44 -32 60.5 -56 Q 77 -80 93 -95 Q 99 -100 154 -151 Q 276 -265 276 -392 Q 276 -435 259 -488 Q 276 -533 276 -582 Q 276 -633 256.5 -686 Q 237 -739 209 -772 Q 201 -779 196 -779 Q 191 -779 191 -774 L 195 -764 Q 195 -763 197 -760.5 Q 199 -758 201.5 -754.5 Q 204 -751 206 -748 Z M 248 -463 Q 255 -432 255 -406 Q 255 -332 207 -280 Q 159 -228 87 -206 Q 71 -202 40 -197 Q 41 -198 50 -219 Q 59 -240 69.5 -256.5 Q 80 -273 93 -285 Q 99 -290 154 -341 Q 217 -399 248 -463 Z" />
+      <path id="E240-z1k9li4a" transform="scale(1,-1)" d="M 179 -646 Q 209 -587 225 -544 Q 255 -462 255 -406 Q 255 -332 207 -280 Q 159 -228 87 -206 Q 79 -204 0 -190 L 0 0 L 22 0 Q 25 0 34.5 -16 Q 44 -32 60.5 -56 Q 77 -80 93 -95 Q 99 -100 154 -151 Q 276 -265 276 -392 Q 276 -464 241 -555 Q 208 -640 175 -687 Q 167 -694 162 -694 Q 157 -694 157 -689 L 161 -679 Q 161 -678 165 -671.5 Q 169 -665 173 -657 Q 177 -649 179 -646 Z" />
+      <path id="E0A2-z1k9li4a" transform="scale(1,-1)" d="M 198 133 Q 281 133 343 97.5 Q 405 62 405 0 Q 405 -64 337 -98.5 Q 269 -133 178 -133 Q 99 -133 49.5 -98 Q 0 -63 0 0 Q 0 63 57 98 Q 114 133 198 133 Z M 293 -21 Q 293 -1 285 23 Q 274 53 252 77 Q 222 108 184 108 L 164 106 Q 141 98 128 78 Q 125 71 120 54 Q 117 44 117 27 Q 117 4 126 -30 Q 135 -63 160 -85 Q 183 -108 222 -108 Q 224 -108 240 -106 Q 268 -99 280 -76 Q 293 -52 293 -21 Z" />
+      <path id="E885-z1k9li4a" transform="scale(1,-1)" d="M 84 0 Q 0 0 0 66 L 1 80 Q 4 87 8 94 Q 17 103 35 108 Q 45 108 54 99 L 58 90 L 60 79 L 56 66 Q 52 58 48 55 L 41 39 Q 41 27 51 23 L 64 19 L 79 19 Q 112 19 138 64 Q 161 105 161 139 L 158 152 Q 155 165 137 172 L 122 176 L 105 175 L 89 172 L 72 162 L 49 144 L 28 144 L 90 326 Q 95 324 107.5 321 Q 120 318 125 317 L 158 314 L 168 314 L 191 317 L 240 326 Q 199 268 151 268 L 141 268 L 119 270 Q 114 272 93 281 L 57 173 L 75 185 L 95 194 L 117 199 L 143 202 Q 159 202 173 197 Q 186 192 197 180 Q 219 156 219 122 Q 219 72 178 35 Q 137 0 84 0 Z" />
    </defs>
-   <style type="text/css">#q1py60h7 g.ending, #q1py60h7 g.fing, #q1py60h7 g.reh, #q1py60h7 g.tempo {font-weight:bold;}#q1py60h7 g.dir, #q1py60h7 g.dynam, #q1py60h7 g.mNum {font-style:italic;}#q1py60h7 g.label {font-weight:normal;}#q1py60h7 ellipse, #q1py60h7 path, #q1py60h7 polygon, #q1py60h7 polyline, #q1py60h7 rect {stroke:currentColor}#q1py60h7 g.cursor {fill:dodgerblue; color:dodgerblue;}#q1py60h7 g.cursor.chord {fill:limegreen; color:limegreen;}#q1py60h7 g.placeholder {visibility:hidden}</style>
-   <svg class="definition-scale" color="black" font-family="Times, Tinos, serif" viewBox="0 0 11890 2800">
+   <style type="text/css">#z1k9li4a g.ending, #z1k9li4a g.fing, #z1k9li4a g.reh, #z1k9li4a g.tempo {font-weight:bold;}#z1k9li4a g.dir, #z1k9li4a g.dynam, #z1k9li4a g.mNum {font-style:italic;}#z1k9li4a g.label {font-weight:normal;}#z1k9li4a ellipse, #z1k9li4a path, #z1k9li4a polygon, #z1k9li4a polyline, #z1k9li4a rect {stroke:currentColor}#z1k9li4a g.cursor {fill:dodgerblue; color:dodgerblue;}#z1k9li4a g.cursor.chord {fill:limegreen; color:limegreen;}#z1k9li4a g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, Tinos, serif" viewBox="0 0 12090 2800">
       <g class="page-margin" transform="translate(500, 500)">
-         <g id="ab9i21q" class="mdiv pageMilestone" />
-         <g id="becb8uz" class="score pageMilestone" />
-         <g id="bs8kykt" class="system">
-            <g id="bect8o4" class="label">
+         <g id="j1mttk59" class="mdiv pageMilestone" />
+         <g id="k1ueo8rd" class="score pageMilestone" />
+         <g id="n1flu353" class="system">
+            <g id="v1d66jek" class="label">
                <text x="1440" y="990" text-anchor="end" font-size="0px">
-                  <tspan id="c1vwcu7s" class="text">
+                  <tspan id="w1fvah9o" class="text">
                      <tspan font-size="405px">Melody</tspan>
                   </tspan>
                </text>
             </g>
-            <g id="d1jw88lg" class="section placeholder systemMilestone">
+            <g id="mufs0b" class="section placeholder systemMilestone">
                <ellipse cx="1620" cy="-540" rx="90" ry="90" />
             </g>
-            <g id="vz1vtvu" class="section placeholder systemMilestone">
+            <g id="h9bkhva" class="section placeholder systemMilestone">
                <ellipse cx="1620" cy="0" rx="90" ry="90" />
             </g>
-            <g id="ts9thr4" class="measure">
-               <g id="c53mebv" class="staff">
-                  <path d="M1620 540 L10890 540" stroke-width="13" />
-                  <path d="M1620 720 L10890 720" stroke-width="13" />
-                  <path d="M1620 900 L10890 900" stroke-width="13" />
-                  <path d="M1620 1080 L10890 1080" stroke-width="13" />
-                  <path d="M1620 1260 L10890 1260" stroke-width="13" />
-                  <g id="d1x4rb3i" class="clef">
-                     <use xlink:href="#E050-q1py60h7" transform="translate(1710, 1080) scale(0.72, 0.72)" />
+            <g id="c174zkgs" class="measure">
+               <g id="l7vji10" class="staff">
+                  <path d="M1620 540 L11094 540" stroke-width="13" />
+                  <path d="M1620 720 L11094 720" stroke-width="13" />
+                  <path d="M1620 900 L11094 900" stroke-width="13" />
+                  <path d="M1620 1080 L11094 1080" stroke-width="13" />
+                  <path d="M1620 1260 L11094 1260" stroke-width="13" />
+                  <g id="x11wjkvm" class="clef">
+                     <use xlink:href="#E050-z1k9li4a" transform="translate(1710, 1080) scale(0.72, 0.72)" />
                   </g>
-                  <g id="ezc738t" class="keySig" />
-                  <g id="f4f97f7" class="meterSig">
-                     <use xlink:href="#E084-q1py60h7" transform="translate(2341, 720) scale(0.72, 0.72)" />
-                     <use xlink:href="#E084-q1py60h7" transform="translate(2341, 1080) scale(0.72, 0.72)" />
+                  <g id="y18dnp8j" class="keySig" />
+                  <g id="z324lmc" class="meterSig">
+                     <use xlink:href="#E084-z1k9li4a" transform="translate(2341, 720) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-z1k9li4a" transform="translate(2341, 1080) scale(0.72, 0.72)" />
                   </g>
-                  <g id="d1ii8ynv" class="layer">
-                     <g id="eo9jmcq" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(2903, 900) scale(0.72, 0.72)" />
+                  <g id="msw1pff" class="layer">
+                     <g id="n7vwfuu" class="tuplet">
+                        <g id="f1gbnaz" class="tupletNum">
+                           <use xlink:href="#E885-z1k9li4a" transform="translate(3784, 288) scale(0.72, 0.72)" />
                         </g>
-                        <g id="s19zaa4r" class="stem">
-                           <path d="M2912 928 L2912 1500" stroke-width="18" />
-                           <g id="t1vf83o1" class="flag">
-                              <use xlink:href="#E243-q1py60h7" transform="translate(2903, 1500) scale(0.72, 0.72)" />
+                        <g id="e11oytox" class="tupletBracket">
+                           <polyline stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" fill="none" points="2912,288 2912,171 3739,171 " />
+                           <polyline stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" fill="none" points="4828,288 4828,171 4001,171 " />
+                        </g>
+                        <g id="o1v2zsft" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(2903, 900) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="g658qpq" class="stem">
+                              <path d="M2912 928 L2912 1500" stroke-width="18" />
+                              <g id="hw5gg3k" class="flag">
+                                 <use xlink:href="#E241-z1k9li4a" transform="translate(2903, 1500) scale(0.72, 0.72)" />
+                              </g>
+                           </g>
+                           <g id="phdsb3t" class="accid" />
+                        </g>
+                        <g id="q1vcvvew" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(3303, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="i1bucm02" class="stem">
+                              <path d="M3520 962 L3520 360" stroke-width="18" />
+                              <g id="j1719ifd" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(3511, 360) scale(0.72, 0.72)" />
+                              </g>
                            </g>
                         </g>
-                        <g id="fy27xmy" class="accid" />
-                     </g>
-                     <g id="gyt6jhr" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(3219, 990) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="ujduoto" class="stem">
-                           <path d="M3436 962 L3436 360" stroke-width="18" />
-                           <g id="v7jrspw" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(3427, 360) scale(0.72, 0.72)" />
+                        <g id="r3j30a5" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(3709, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="k1n6xm0j" class="stem">
+                              <path d="M3926 1052 L3926 450" stroke-width="18" />
+                              <g id="l1703clx" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(3917, 450) scale(0.72, 0.72)" />
+                              </g>
                            </g>
                         </g>
-                     </g>
-                     <g id="h1mathkp" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(3625, 1080) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="w8zhafo" class="stem">
-                           <path d="M3842 1052 L3842 450" stroke-width="18" />
-                           <g id="xwbuvqs" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(3833, 450) scale(0.72, 0.72)" />
+                        <g id="s1gwj4a8" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(4205, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="mfzvsqu" class="stem">
+                              <path d="M4422 962 L4422 360" stroke-width="18" />
+                              <g id="n1et39dj" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(4413, 360) scale(0.72, 0.72)" />
+                              </g>
                            </g>
                         </g>
-                     </g>
-                     <g id="ij8wuyt" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(4121, 990) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="y1v16acd" class="stem">
-                           <path d="M4338 962 L4338 360" stroke-width="18" />
-                           <g id="z2uhdxx" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(4329, 360) scale(0.72, 0.72)" />
+                        <g id="tu1skoo" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(4611, 1170) scale(0.72, 0.72)" />
                            </g>
-                        </g>
-                     </g>
-                     <g id="j1bl54w2" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(4527, 1170) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="apqq5p1" class="stem">
-                           <path d="M4744 1142 L4744 540" stroke-width="18" />
-                           <g id="b19hgll5" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(4735, 540) scale(0.72, 0.72)" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="kyddvrg" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(5023, 1080) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="c1o2ekhg" class="stem">
-                           <path d="M5240 1052 L5240 450" stroke-width="18" />
-                           <g id="d1qeiwk5" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(5231, 450) scale(0.72, 0.72)" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="lzj781y" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(5519, 990) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="e1sz12gv" class="stem">
-                           <path d="M5736 962 L5736 360" stroke-width="18" />
-                           <g id="f1gndek2" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(5727, 360) scale(0.72, 0.72)" />
+                           <g id="ooszq57" class="stem">
+                              <path d="M4828 1142 L4828 540" stroke-width="18" />
+                              <g id="pn4q84i" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(4819, 540) scale(0.72, 0.72)" />
+                              </g>
                            </g>
                         </g>
                      </g>
-                     <g id="malyfv0" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(6015, 900) scale(0.72, 0.72)" />
+                     <g id="u1a7qp3h" class="tuplet">
+                        <g id="r1jq3fvd" class="tupletNum">
+                           <use xlink:href="#E885-z1k9li4a" transform="translate(6140, 288) scale(0.72, 0.72)" />
                         </g>
-                        <g id="gumaze7" class="stem">
-                           <path d="M6024 928 L6024 1500" stroke-width="18" />
-                           <g id="h1cv8ttv" class="flag">
-                              <use xlink:href="#E241-q1py60h7" transform="translate(6015, 1500) scale(0.72, 0.72)" />
+                        <g id="q162xvt5" class="tupletBracket">
+                           <polyline stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" fill="none" points="5116,288 5116,171 6095,171 " />
+                           <polyline stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" fill="none" points="7336,288 7336,171 6357,171 " />
+                        </g>
+                        <g id="v1fycrba" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(5107, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="s8l7l13" class="stem">
+                              <path d="M5324 1052 L5324 450" stroke-width="18" />
+                              <g id="tkn75oy" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(5315, 450) scale(0.72, 0.72)" />
+                              </g>
                            </g>
                         </g>
-                        <g id="ngkccqe" class="accid" />
-                     </g>
-                     <g id="o1y406ea" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(6465, 990) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="i13tnyvh" class="stem">
-                           <path d="M6682 962 L6682 360" stroke-width="18" />
-                           <g id="jkk4pbo" class="flag">
-                              <use xlink:href="#E240-q1py60h7" transform="translate(6673, 360) scale(0.72, 0.72)" />
+                        <g id="wfotq6q" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(5603, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="u1qqr6sj" class="stem">
+                              <path d="M5820 962 L5820 360" stroke-width="18" />
+                              <g id="vwefm1z" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(5811, 360) scale(0.72, 0.72)" />
+                              </g>
                            </g>
                         </g>
-                     </g>
-                     <g id="ppd32kt" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(6915, 1080) scale(0.72, 0.72)" />
+                        <g id="xqsv6w3" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(6099, 900) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="x8rgb8a" class="dots">
+                              <ellipse cx="6415" cy="810" rx="36" ry="36" />
+                           </g>
+                           <g id="wi2p8pu" class="stem">
+                              <path d="M6108 928 L6108 1500" stroke-width="18" />
+                              <g id="ya6xkjk" class="flag">
+                                 <use xlink:href="#E241-z1k9li4a" transform="translate(6099, 1500) scale(0.72, 0.72)" />
+                              </g>
+                           </g>
+                           <g id="y1n41op3" class="accid" />
                         </g>
-                        <g id="kjxko11" class="stem">
-                           <path d="M7132 1052 L7132 450" stroke-width="18" />
-                           <g id="lgcew23" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(7123, 450) scale(0.72, 0.72)" />
+                        <g id="zxg7lxh" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(6609, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="a10uu5ld" class="dots">
+                              <ellipse cx="6925" cy="990" rx="36" ry="36" />
+                           </g>
+                           <g id="z1oipwz1" class="stem">
+                              <path d="M6826 962 L6826 360" stroke-width="18" />
+                              <g id="b1s2tsl9" class="flag">
+                                 <use xlink:href="#E240-z1k9li4a" transform="translate(6817, 360) scale(0.72, 0.72)" />
+                              </g>
                            </g>
                         </g>
-                     </g>
-                     <g id="q1g102c1" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(7321, 1170) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="mk7dxeu" class="stem">
-                           <path d="M7538 1142 L7538 540" stroke-width="18" />
-                           <g id="n1u12rjr" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(7529, 540) scale(0.72, 0.72)" />
+                        <g id="aqctuh5" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(7119, 1080) scale(0.72, 0.72)" />
                            </g>
-                        </g>
-                     </g>
-                     <g id="r8f7qlr" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(7817, 1080) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="oxjinfz" class="stem">
-                           <path d="M8034 1052 L8034 450" stroke-width="18" />
-                           <g id="p1psawf3" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(8025, 450) scale(0.72, 0.72)" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="siw70q3" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(8313, 990) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="q5pfww0" class="stem">
-                           <path d="M8530 962 L8530 360" stroke-width="18" />
-                           <g id="r5hd11z" class="flag">
-                              <use xlink:href="#E244-q1py60h7" transform="translate(8521, 360) scale(0.72, 0.72)" />
-                           </g>
-                        </g>
-                     </g>
-                     <g id="tabkco1" class="note">
-                        <g class="notehead">
-                           <use xlink:href="#E0A4-q1py60h7" transform="translate(8719, 1080) scale(0.72, 0.72)" />
-                        </g>
-                        <g id="sh1a0qf" class="stem">
-                           <path d="M8936 1052 L8936 450" stroke-width="18" />
-                           <g id="t1uucayb" class="flag">
-                              <use xlink:href="#E242-q1py60h7" transform="translate(8927, 450) scale(0.72, 0.72)" />
+                           <g id="c18wvrul" class="stem">
+                              <path d="M7336 1052 L7336 450" stroke-width="18" />
+                              <g id="d97j7kc" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(7327, 450) scale(0.72, 0.72)" />
+                              </g>
                            </g>
                         </g>
                      </g>
-                     <g id="uerxkik" class="note">
+                     <g id="b1k7n9fv" class="tuplet">
+                        <g id="f1wbskvn" class="tupletNum">
+                           <use xlink:href="#E885-z1k9li4a" transform="translate(8251, 333) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="e1rbmrtu" class="tupletBracket">
+                           <polyline stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" fill="none" points="7534,423 7534,306 8206,231 " />
+                           <polyline stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter" fill="none" points="9140,243 9140,126 8468,202 " />
+                        </g>
+                        <g id="c34ddw4" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(7525, 1170) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="g143swfi" class="stem">
+                              <path d="M7742 1142 L7742 540" stroke-width="18" />
+                              <g id="h1q6rbbq" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(7733, 540) scale(0.72, 0.72)" />
+                              </g>
+                           </g>
+                        </g>
+                        <g id="d91vjgz" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(8021, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="i14k3tz1" class="stem">
+                              <path d="M8238 1052 L8238 450" stroke-width="18" />
+                              <g id="j1vax37n" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(8229, 450) scale(0.72, 0.72)" />
+                              </g>
+                           </g>
+                        </g>
+                        <g id="ef2zvkm" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(8517, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="kfgm44t" class="stem">
+                              <path d="M8734 962 L8734 360" stroke-width="18" />
+                              <g id="l12kwrvz" class="flag">
+                                 <use xlink:href="#E242-z1k9li4a" transform="translate(8725, 360) scale(0.72, 0.72)" />
+                              </g>
+                           </g>
+                        </g>
+                        <g id="f13lz9h" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-z1k9li4a" transform="translate(8923, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="mobxena" class="stem">
+                              <path d="M9140 1052 L9140 450" stroke-width="18" />
+                              <g id="njc6uf7" class="flag">
+                                 <use xlink:href="#E240-z1k9li4a" transform="translate(9131, 450) scale(0.72, 0.72)" />
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="g1wrtbop" class="note">
                         <g class="notehead">
-                           <use xlink:href="#E0A2-q1py60h7" transform="translate(9125, 1170) scale(0.72, 0.72)" />
+                           <use xlink:href="#E0A2-z1k9li4a" transform="translate(9329, 1170) scale(0.72, 0.72)" />
                         </g>
                      </g>
                   </g>
                </g>
-               <g id="b8x9acf" class="barLine">
-                  <path d="M10715 540 L10715 1260" stroke-width="27" />
-                  <path d="M10845 540 L10845 1260" stroke-width="90" />
+               <g id="klfy4l2" class="barLine">
+                  <path d="M10919 540 L10919 1260" stroke-width="27" />
+                  <path d="M11049 540 L11049 1260" stroke-width="90" />
                </g>
             </g>
-            <g id="e1gmkcxw" class="systemMilestoneEnd vz1vtvu" />
-            <g id="f15v9fbn" class="systemMilestoneEnd d1jw88lg" />
+            <g id="q1i90f0n" class="systemMilestoneEnd h9bkhva" />
+            <g id="r1d97pkf" class="systemMilestoneEnd mufs0b" />
          </g>
-         <g id="g17rvkk5" class="pageMilestoneEnd becb8uz" />
-         <g id="h1e8yo0b" class="pageMilestoneEnd ab9i21q" />
-         <g id="i1g1n4t2" class="pgHead autogenerated" />
+         <g id="s3rd3sg" class="pageMilestoneEnd k1ueo8rd" />
+         <g id="tixi1h0" class="pageMilestoneEnd j1mttk59" />
+         <g id="u3gfoi5" class="pgHead autogenerated" />
       </g>
    </svg>
 </svg>
