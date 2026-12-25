@@ -8,6 +8,12 @@ name: GitHub Pages & Release
 # MIDI — sont produits dans le dépôt ganassi_generator via pwa/build_dataset.py,
 # à partir du corpus local non publié). Voir README.md, section « Mise à jour ».
 
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
 permissions:
   contents: write # création de la release
   pages: write # déploiement Pages
