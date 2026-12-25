@@ -3,7 +3,7 @@
    Incrémenter CACHE à chaque déploiement pour purger les anciens caches. */
 'use strict';
 
-const CACHE = 'ganassi-v1';
+const CACHE = 'ganassi-v2';
 
 const SHELL = [
   './',
