@@ -123,8 +123,11 @@ function currentTempo() {
 
 function playExample(id) {
   const e = BY_ID.get(id);
-  if (!e || !e.notes.length) return;
-  playNotes(e.notes, currentTempo(), 'ex-' + id);
+  if (!e) return;
+  // `play` = timing de lecture propre (MIDI site ou corpus nettoyé) ; `notes` en repli
+  const seq = (e.play && e.play.length) ? e.play : e.notes;
+  if (!seq || !seq.length) return;
+  playNotes(seq, currentTempo(), 'ex-' + id);
 }
 
 /* ---------- filtres ---------- */
@@ -275,14 +278,18 @@ function detailHTML(e) {
 
   const motto = e.motto_id != null && BY_ID.has(e.motto_id) ? (() => {
     const m = BY_ID.get(e.motto_id);
+    const mNotation = m.notation
+      ? `<div class="notation"><img src="${esc(m.notation)}" alt="Notation du motto ${m.id}" loading="lazy"></div>`
+      : '';
     return (
-      `<div class="card">` +
-      `<h3>Motto associé</h3>` +
-      `<p>#${m.id} · ${esc(m.debut)} → ${esc(m.fin)} · ${esc(labelMouvement(m.mouvement))} ` +
+      `<div class="card motto-card">` +
+      `<h3>Modèle — motto #${m.id}</h3>` +
+      mNotation +
+      `<p>${esc(m.debut)} → ${esc(m.fin)} · ${esc(labelMouvement(m.mouvement))} ` +
       `${esc(labelDirection(m.direction))} · ${m.nb ?? '?'} notes</p>` +
       `<div class="actions">` +
       `<button class="btn" data-play="ex-${m.id}"><span class="glyph">▶</span> Écouter le motto</button>` +
-      `<a class="btn btn-ghost" href="#/exemple/${m.id}">Voir le motto →</a>` +
+      `<a class="btn btn-ghost" href="#/exemple/${m.id}">Voir la fiche du motto →</a>` +
       `</div></div>`
     );
   })() : '';
@@ -309,6 +316,7 @@ function detailHTML(e) {
     `<button class="btn btn-ghost back" id="btn-back">← Retour</button>` +
     `<h2 class="detail-title">Exemple #${e.id}</h2>` +
     `<div class="badges">${badges}</div>` +
+    motto +
     notation +
     `<div class="player">` +
     `<button class="play-big" data-play="ex-${e.id}">▶ Lire</button>` +
@@ -321,7 +329,7 @@ function detailHTML(e) {
     `<div><dt>Notes</dt><dd>${e.nb ?? '?'}</dd></div>` +
     `<div><dt>Source</dt><dd>${esc(e.source)}<br>mesure ${esc(e.measure)}</dd></div>` +
     `</dl>` +
-    motto + site
+    site
   );
 }
 
